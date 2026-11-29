@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-11-28T07:13:08.799Z",
+  "checked_at": "2026-11-29T07:14:05.923Z",
   "period": "Последние 30 дней",
-  "views": 13756,
-  "viewers": 8597,
-  "followers_net": 78,
+  "views": 13750,
+  "viewers": 8606,
+  "followers_net": 51,
   "interactions": 178,
   "links": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "viewers_followers": 86,
-  "viewers_nonfollowers": 8511,
+  "viewers_nonfollowers": 8520,
   "followers": 187,
   "viewers_demo": {
     "countries": [
@@ -29,22 +29,22 @@
         "pct": 1
       },
       {
-        "name": "Казахстан",
+        "name": "Нидерланды",
         "pct": 1
       },
       {
-        "name": "Нидерланды",
+        "name": "Казахстан",
         "pct": 1
       }
     ],
     "cities": [
       {
         "name": "Москва",
-        "pct": 38
+        "pct": 36
       },
       {
         "name": "Химки, Московская область",
-        "pct": 10
+        "pct": 13
       },
       {
         "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
@@ -52,10 +52,10 @@
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 2
+        "pct": 3
       },
       {
-        "name": "Балашиха",
+        "name": "Lyubertsy, Tul'Skaya Oblast', Russia",
         "pct": 2
       }
     ],
@@ -138,14 +138,14 @@
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 3
-      },
-      {
-        "name": "Казань",
         "pct": 2
       },
       {
-        "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
+        "name": "Новосибирск, Новосибирская обл.",
+        "pct": 2
+      },
+      {
+        "name": "Казань",
         "pct": 2
       }
     ],
@@ -212,12 +212,12 @@
       "n": 68
     },
     {
-      "name": "Book Threads",
+      "name": "Travel Threads",
       "n": 65
     },
     {
-      "name": "Travel Threads",
-      "n": 65
+      "name": "Book Threads",
+      "n": 64
     },
     {
       "name": "Mom Threads",
@@ -242,18 +242,9 @@
     {
       "name": "маркетинг",
       "n": 27
-    },
-    {
-      "name": "Москва",
-      "n": 27
     }
   ],
   "peak": [
-    {
-      "day": "Friday",
-      "time": "12 PM - 3 PM",
-      "viewers": 5444
-    },
     {
       "day": "Sunday",
       "time": "9 AM - 12 PM",
@@ -263,12 +254,17 @@
       "day": "Monday",
       "time": "9 PM - 12 AM",
       "viewers": 5179
+    },
+    {
+      "day": "Tuesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 5049
     }
   ],
   "change": {
-    "views": -13,
-    "viewers": -9,
-    "followers_net": 72,
-    "interactions": -54
+    "views": -31,
+    "viewers": -29,
+    "followers_net": 38,
+    "interactions": -61
   }
 }
