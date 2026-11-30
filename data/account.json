@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-11-29T07:14:05.923Z",
+  "checked_at": "2026-11-30T07:20:02.190Z",
   "period": "Последние 30 дней",
-  "views": 13750,
-  "viewers": 8606,
-  "followers_net": 51,
-  "interactions": 178,
+  "views": 9432,
+  "viewers": 5806,
+  "followers_net": 3,
+  "interactions": 112,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 82
+      "clicks": 43
     }
   ],
-  "viewers_followers": 86,
-  "viewers_nonfollowers": 8520,
-  "followers": 187,
+  "viewers_followers": 73,
+  "viewers_nonfollowers": 5733,
+  "followers": 186,
   "viewers_demo": {
     "countries": [
       {
@@ -134,18 +134,18 @@
       },
       {
         "name": "Химки, Московская область",
-        "pct": 7
-      },
-      {
-        "name": "Санкт-Петербург",
-        "pct": 2
+        "pct": 8
       },
       {
         "name": "Новосибирск, Новосибирская обл.",
         "pct": 2
       },
       {
-        "name": "Казань",
+        "name": "Балашиха",
+        "pct": 2
+      },
+      {
+        "name": "Санкт-Петербург",
         "pct": 2
       }
     ],
@@ -182,7 +182,7 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 63
+        "pct": 62
       },
       {
         "name": "Мужской",
@@ -197,51 +197,43 @@
   "interests": [
     {
       "name": "Путешествия",
-      "n": 100
+      "n": 57
     },
     {
       "name": "Dating Threads",
-      "n": 99
-    },
-    {
-      "name": "спорт",
-      "n": 68
-    },
-    {
-      "name": "Психология",
-      "n": 68
-    },
-    {
-      "name": "Travel Threads",
-      "n": 65
+      "n": 55
     },
     {
       "name": "Book Threads",
-      "n": 64
+      "n": 49
     },
     {
       "name": "Mom Threads",
-      "n": 59
+      "n": 44
+    },
+    {
+      "name": "Психология",
+      "n": 44
+    },
+    {
+      "name": "спорт",
+      "n": 41
+    },
+    {
+      "name": "Travel Threads",
+      "n": 33
     },
     {
       "name": "AI Threads",
-      "n": 46
+      "n": 30
     },
     {
       "name": "бизнес",
-      "n": 43
+      "n": 22
     },
     {
       "name": "Книги",
-      "n": 29
-    },
-    {
-      "name": "Отношения",
-      "n": 28
-    },
-    {
-      "name": "маркетинг",
-      "n": 27
+      "n": 18
     }
   ],
   "peak": [
@@ -262,9 +254,9 @@
     }
   ],
   "change": {
-    "views": -31,
-    "viewers": -29,
-    "followers_net": 38,
-    "interactions": -61
+    "views": -66,
+    "viewers": -66,
+    "followers_net": 2,
+    "interactions": -79
   }
 }
