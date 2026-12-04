@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-03T07:14:57.913Z",
+  "checked_at": "2026-12-04T07:14:52.931Z",
   "period": "Последние 30 дней",
-  "views": 1147,
-  "viewers": 448,
-  "followers_net": 2,
+  "views": 1215,
+  "viewers": 445,
+  "followers_net": 1,
   "interactions": 14,
   "links": [
     {
@@ -11,9 +11,9 @@
       "clicks": 16
     }
   ],
-  "viewers_followers": 47,
-  "viewers_nonfollowers": 401,
-  "followers": 186,
+  "viewers_followers": 48,
+  "viewers_nonfollowers": 397,
+  "followers": 185,
   "viewers_demo": {
     "countries": [
       {
@@ -108,7 +108,7 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 80
+        "pct": 79
       },
       {
         "name": "Казахстан",
@@ -130,22 +130,22 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 26
+        "pct": 25
       },
       {
         "name": "Химки, Московская область",
-        "pct": 8
+        "pct": 9
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 2
-      },
-      {
-        "name": "Новосибирск, Новосибирская обл.",
-        "pct": 2
+        "pct": 3
       },
       {
         "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
+        "pct": 2
+      },
+      {
+        "name": "Казань",
         "pct": 2
       }
     ],
@@ -182,7 +182,7 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 62
+        "pct": 63
       },
       {
         "name": "Мужской",
@@ -238,14 +238,13 @@
     {
       "name": "Природа",
       "n": 3
+    },
+    {
+      "name": "работа",
+      "n": 3
     }
   ],
   "peak": [
-    {
-      "day": "Wednesday",
-      "time": "9 PM - 12 AM",
-      "viewers": 4229
-    },
     {
       "day": "Thursday",
       "time": "9 PM - 12 AM",
@@ -255,6 +254,11 @@
       "day": "Monday",
       "time": "9 PM - 12 AM",
       "viewers": 3444
+    },
+    {
+      "day": "Friday",
+      "time": "12 PM - 3 PM",
+      "viewers": 3414
     }
   ],
   "change": {
