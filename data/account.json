@@ -1,10 +1,10 @@
 {
-  "checked_at": "2026-12-05T07:14:57.233Z",
+  "checked_at": "2026-12-06T07:15:15.483Z",
   "period": "Последние 30 дней",
-  "views": 1143,
-  "viewers": 433,
-  "followers_net": 2,
-  "interactions": 14,
+  "views": 1078,
+  "viewers": 430,
+  "followers_net": 3,
+  "interactions": 12,
   "links": [
     {
       "title": "Забронировать домик",
@@ -12,13 +12,13 @@
     }
   ],
   "viewers_followers": 48,
-  "viewers_nonfollowers": 385,
+  "viewers_nonfollowers": 382,
   "followers": 186,
   "viewers_demo": {
     "countries": [
       {
         "name": "Россия",
-        "pct": 75
+        "pct": 74
       },
       {
         "name": "Беларусь",
@@ -40,7 +40,7 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 24
+        "pct": 22
       },
       {
         "name": "Химки, Московская область",
@@ -48,7 +48,7 @@
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 5
+        "pct": 6
       },
       {
         "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
@@ -56,7 +56,7 @@
       },
       {
         "name": "Минск",
-        "pct": 2
+        "pct": 3
       }
     ],
     "age": [
@@ -66,15 +66,15 @@
       },
       {
         "name": "18 – 24",
-        "pct": 13
+        "pct": 14
       },
       {
         "name": "25 – 34",
-        "pct": 52
+        "pct": 51
       },
       {
         "name": "35 – 44",
-        "pct": 24
+        "pct": 23
       },
       {
         "name": "45 – 54",
@@ -92,15 +92,15 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 60
+        "pct": 58
       },
       {
         "name": "Мужской",
-        "pct": 18
+        "pct": 20
       },
       {
         "name": "Другое",
-        "pct": 22
+        "pct": 23
       }
     ]
   },
@@ -130,7 +130,7 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 26
+        "pct": 25
       },
       {
         "name": "Химки, Московская область",
@@ -141,11 +141,11 @@
         "pct": 3
       },
       {
-        "name": "Новосибирск, Новосибирская обл.",
+        "name": "Балашиха",
         "pct": 2
       },
       {
-        "name": "Казань",
+        "name": "Ростов-на-Дону",
         "pct": 2
       }
     ],
@@ -201,26 +201,22 @@
     },
     {
       "name": "Book Threads",
-      "n": 10
+      "n": 9
     },
     {
       "name": "Art Threads",
       "n": 7
     },
     {
-      "name": "Music Threads",
-      "n": 6
-    },
-    {
       "name": "Travel Threads",
       "n": 6
     },
     {
-      "name": "маркетинг",
-      "n": 4
+      "name": "Psychology Threads",
+      "n": 6
     },
     {
-      "name": "спорт",
+      "name": "маркетинг",
       "n": 4
     },
     {
@@ -236,11 +232,15 @@
       "n": 4
     },
     {
-      "name": "Природа",
+      "name": "Threads",
       "n": 3
     },
     {
-      "name": "работа",
+      "name": "дизайн",
+      "n": 3
+    },
+    {
+      "name": "Природа",
       "n": 3
     }
   ],
@@ -251,20 +251,20 @@
       "viewers": 3444
     },
     {
-      "day": "Friday",
-      "time": "12 PM - 3 PM",
-      "viewers": 3414
-    },
-    {
       "day": "Sunday",
       "time": "9 PM - 12 AM",
       "viewers": 3407
+    },
+    {
+      "day": "Tuesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 3359
     }
   ],
   "change": {
     "views": -96,
     "viewers": -98,
-    "followers_net": 1,
-    "interactions": -97
+    "followers_net": 2,
+    "interactions": -98
   }
 }
