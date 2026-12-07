@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-06T07:15:15.483Z",
+  "checked_at": "2026-12-07T07:15:43.301Z",
   "period": "Последние 30 дней",
-  "views": 1078,
-  "viewers": 430,
+  "views": 1001,
+  "viewers": 418,
   "followers_net": 3,
   "interactions": 12,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 22
+      "clicks": 18
     }
   ],
-  "viewers_followers": 48,
-  "viewers_nonfollowers": 382,
+  "viewers_followers": 46,
+  "viewers_nonfollowers": 372,
   "followers": 186,
   "viewers_demo": {
     "countries": [
@@ -145,15 +145,11 @@
         "pct": 2
       },
       {
-        "name": "Ростов-на-Дону",
+        "name": "Казань",
         "pct": 2
       }
     ],
     "age": [
-      {
-        "name": "13 – 17",
-        "pct": 1
-      },
       {
         "name": "18 – 24",
         "pct": 11
@@ -168,7 +164,7 @@
       },
       {
         "name": "45 – 54",
-        "pct": 5
+        "pct": 6
       },
       {
         "name": "55 – 64",
@@ -238,10 +234,6 @@
     {
       "name": "дизайн",
       "n": 3
-    },
-    {
-      "name": "Природа",
-      "n": 3
     }
   ],
   "peak": [
@@ -262,7 +254,7 @@
     }
   ],
   "change": {
-    "views": -96,
+    "views": -97,
     "viewers": -98,
     "followers_net": 2,
     "interactions": -98
