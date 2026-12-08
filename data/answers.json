@@ -1,352 +1,12 @@
 {
-  "updated": "2026-12-07T07:15:47.051Z",
+  "updated": "2026-12-08T07:15:00.538Z",
   "entries": [
-    {
-      "id": "2026-12-05-05",
-      "kind": "request",
-      "post_url": "https://www.threads.com/@diankalitosh/post/DgjoFl-CNYf",
-      "author": "@diankalitosh",
-      "post_text": "Здравствуйте! Подскажите может кто сдает домик с купелью (чаном) с 5 по 6 декабря?\n2\n6\n2",
-      "post_date": "2026-12-05",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-06",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@amngldva7/post/DgizMIBiEO4",
-      "author": "@amngldva7",
-      "post_text": "УРАЛЬСК | ОРАЛ\nЭТО ВЕТКА САМОРЕКЛАМЫ\nКоснулся, получил МНОГО,\nОЧЕНЬ МНОГО КЛИЕНТОВ💚\n11\n16\n1",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-07",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@my.llabell/post/DgjrTziCp0s",
-      "author": "@my.llabell",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nКоснулся - получил МНОГО КЛИЕНТОВ\nВсех обняла\nУ меня бирки для брендов✨\n3\n4",
-      "post_date": "2026-12-05",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-08",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@vikalubb/post/DgjsW6dgpi7",
-      "author": "@vikalubb",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ✨\nДелитесь кто чем занимается \n1\n/\n2\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-09",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@lawyer_spb_msk/post/DgiNdLPCDkr",
-      "author": "@lawyer_spb_msk",
-      "post_text": "Это ветка саморекламы и взаимной подписки. Пишите, кто чем занимается. \n1\n/\n2\n2\n10",
-      "post_date": "2026-12-04",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-10",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@krokorina2/post/DgiKjujDROE",
-      "author": "@krokorina2",
-      "post_text": "ветка саморекламы!\nя начну  \n1\n/\n2\n5\n5\n1",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-11",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@dr_mamadina/post/DgiZUJkiCIN",
-      "author": "@dr_mamadina",
-      "post_text": "Ветка саморекламы,дерзайте!!\n45\n100",
-      "post_date": "2026-12-04",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-13",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@bodriy_marketing/post/DgjmFCIjae0",
-      "author": "@bodriy_marketing",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nРассказывайте ,кто чем занимается?\n2",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-15",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@tatyyyana_003/post/DgjsNGTCI8x",
-      "author": "@tatyyyana_003",
-      "post_text": "Волгоград, ветка саморекламы💕\nДевочки, рассказывайте, кто чем занимается?\nVolgograd, Russia",
-      "post_date": "2026-12-05",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-17",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@wow.card.design/post/DgjrGTBjWVk",
-      "author": "@wow.card.design",
-      "post_text": "Ветка саморекламы.\nУчусь веб-дизайном и ищу свои первые заказы\nТакже рисую и занимаюсь эпоксидной смолой, делаю сама себе ногти и мечтаю об удаленке что бы на максимум заняться своим творчеством",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-18",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@_zhkr_/post/DgjpwXJjeqT",
-      "author": "@_zhkr_",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ \nПоддержать мое дело стоит 0 рублей и одна секунда Вашего времени \nХочу, что бы мои елочные украшения увидел весь threads  \n1\n/\n2\nИИ-контент\n15\n5\n8",
-      "post_date": "2026-12-05",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-19",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@zagar_caramell/post/DgjpfrdgOC0",
-      "author": "@zagar_caramell",
-      "post_text": "Ветка саморекламы , день 2 ✨\nВ голове всегда один и тот же вопрос 🤔\nПочему котики набирают больше популярность , а не моӗ дело 🤣🤣🤣🤌🏼\nЯ Лера , я мастер Моментального Загара с маленькой студией , в маленьком городе\nКемерово 🙌✨\nИ я подарю тебе солнце 🌞\nв любую погоду 😌🤗😉\nDecember Magic\n· Peaceful Reveries\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-21",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@vremya_psy/post/DgjmGeUiBzp",
-      "author": "@vremya_psy",
-      "post_text": "Ветка саморекламы.\nМосква и область.\nРассказывайте, кто чем занимается.\nБудем дружить.\nНемного о нас: психологи для взрослых, детей, подростков, пар. Очно - в Домодедово и Москве, онлайн - по всему миру.\n8-929-589-99-05\n9\n15",
-      "post_date": "2026-12-05",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-23",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@siz_ulyana/post/DgjlpH3jNVZ",
-      "author": "@siz_ulyana",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nЯ, начну. Меня зовут Ульяна и я создаю украшения ручной работы из натуральных камней. Вот одна из моих недавних работ. Колье из жемчуга Майорка с бархатным абрикосом.\nА чем занимаетесь вы? 😊",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-24",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@buyer_brandskz/post/DgjjRBcGCV9",
-      "author": "@buyer_brandskz",
-      "post_text": "ЭТО ВЕТКА САМОРЕКЛАМЫ\nКОСНУЛСЯ -ПОЛУЧИЛ КЛИЕНТОВ🔥😍\n9\n8",
-      "post_date": "2026-12-05",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-27",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@_zhkr_/post/DgjeX6uDXjS",
-      "author": "@_zhkr_",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ, ПОКАЗЫВАЙТЕ СВОИ ШЕДЕВРЫ \nЯ начну: ▓\nПоддержать мое дело стоит 0 рублей и одна секунда Вашего времени ▓\nХочу, что бы мои елочные украшения увидел весь threads  🙏🏽🥰▓\nИИ-контент\n7\n4\n9",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-28",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@christina__guzeeva/post/DgjeGHtiINx",
-      "author": "@christina__guzeeva",
-      "post_text": "Ну это же и есть ветка саморекламы))\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-29",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@lanediting/post/DgjY3RTiEuO",
-      "author": "@lanediting",
-      "post_text": "Утренняя ветка САМОРЕКЛАМЫ\nЯ монтажер видео, монтирую рилсы и видео для ютуба. Чем занимаешься ты?\n5",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-30",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@zurab_pro/post/DgjWUncCFG1",
-      "author": "@zurab_pro",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ ⚡️2027 ⚡️\nДелитесь кто чем занимается. Начну: \n1\n/\n2\n7\n35\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-32",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@y.kimshaaa/post/Dgi-7EjDXlr",
-      "author": "@y.kimshaaa",
-      "post_text": "⚡️ВЕТКА САМОРЕКЛАМЫ ⚡️\nдавайте знакомиться!\nЯ начну, меня зовут Яна и я создаю украшения ручной работы в память о своем погибшем молодом человеке, с большой любовьб и трепетом к каждому изделию ❤️‍🩹\n3\n3\n1\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-33",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@maria_lashes._/post/Dgi-M2oDSkg",
-      "author": "@maria_lashes._",
-      "post_text": "Ветка саморекламы! 👇\nРассказывайте, чем занимаетесь, какие услуги предлагаете и кому можете быть полезны.\nДавайте знакомиться и поддерживать друг друга 🤍\n3\n2\n2",
-      "post_date": "2026-12-05",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-34",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@king_serega_yt/post/Dgi6CmqCMCR",
-      "author": "@king_serega_yt",
-      "post_text": "Ветка саморекламы, можете написать чем. удете полезны\n1",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-36",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@migragate.official/post/Dgi0-QLnRTo",
-      "author": "@migragate.official",
-      "post_text": "Ветка саморекламы, коснулся - получил 1000+ клиентов в 2027 году!\nМы начнем - мы помогаем переехать в США и легализоваться здесь\n2",
-      "post_date": "2026-12-04",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-37",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@kirmi4_/post/Dgiwzk-Mk5K",
-      "author": "@kirmi4_",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nФрилансеры, продюсеры, начинающие блогеры делитесь своими опытом и чем можете быть полезны\nдавайте поможем друг другу🔥\n8\n13",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-38",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@kvashnina_horar/post/DgivKHJkfpW",
-      "author": "@kvashnina_horar",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ день 3🤍\nРассказывайте ,чем вы занимаетесь? Я начну 👇🏻\nЯ Хорарный астролог с самом начале своего пути,но я взяла сильный старт в обучении и прошла теорию за неделю и уже активно практикую! Отвечу на любой ,волнующий вас вопрос 😻 плюсом я сделала благодарительную акцию для мвлашей в этом году и у кого есть детки отправлю подарок 🥺🥰\n8\n19",
-      "post_date": "2026-12-04",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-39",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@darya.pro.online/post/DgirfpnDUBe",
-      "author": "@darya.pro.online",
-      "post_text": "ЭТО ВЕТКА САМОРЕКЛАМЫ\nКоснулся, получил МНОГО,\nОЧЕНЬ МНОГО КЛИЕНТОВ🐻🤎",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-40",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@ilik_.valeri/post/DgiqrgiiJXe",
-      "author": "@ilik_.valeri",
-      "post_text": "9 ч.\nНочная ветка САМОРЕКЛАМЫ✨🔥\nПусть все, кто напишет здесь комментарий получат завтра +1000 клиентов\nРассказывайте кто вы, чем занимаетесь?👇🏽 \n1\n/\n2\n3\n2\n1",
-      "post_date": "2026-12-04",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-41",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@elegantsyui/post/Dgip6_Mjrsh",
-      "author": "@elegantsyui",
-      "post_text": "ВЕТКА САМОРЕКЛАМЫ 💫\nКОСНУЛСЯ-ПОЛУЧИЛ КЛИЕНТА 💭\nПишите, кто чем занимается) 🫰\n1\n2",
-      "post_date": "2026-12-04",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-42",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@woxi.ru/post/Dgfj2wBiJw9",
-      "author": "@woxi.ru",
-      "post_text": "Давайте знакомиться! 🙂\nРасскажите в комментариях, чем занимаетесь. У вас свой бизнес, магазин, мастерская, производите что-то своими руками или оказываете услуги?\nРасскажите о своём деле, покажите свои работы и поделитесь тем, чем гордитесь. Возможно, здесь вы найдёте новых клиентов или партнёров!\nА мы развиваем WOXI.RU | ВОКСИ - российскую площадку бесплатных объявлений. У нас можно бесплатно ра",
-      "post_date": "2026-12-03",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-43",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@aidana.tobasheva/post/DgjekhDpfZ7",
-      "author": "@aidana.tobasheva",
-      "post_text": "2 ч.\nПоддержите малый бизнес\nНе хочу платить блогерам\nДля заказа 87714466233🤍\n3\n1",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-44",
-      "kind": "request",
-      "post_url": "https://www.threads.com/@by_aksenovalash/post/DghuaUcAPJn",
-      "author": "@by_aksenovalash",
-      "post_text": "Всем привет, хотим снять домик на четверых в начале января , с баней и купелью , посоветуйте или напишите пожалуйста ❤️ Минск\n17\n32\n2",
-      "post_date": "2026-12-04",
-      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-48",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@kashnikovich/post/DgjlnR-jMMO",
-      "author": "@kashnikovich",
-      "post_text": "Творческие и талантливые люди — знайте, вы прекрасны! 🤩✨\nПокажите себя и свои изделия 👇\nНа фото я, Максим, со съёмки моего мастер-класса с чехлом из питона, но главное моё ремесло — ремешки для часов из крокодила и питона (6 лет ручной работы, любой уровень сложности).\nРасскажите в комментариях, чем занимаетесь вы — кидайте фото своих работ. Посмотрим, кто что делает руками и насколько нас много",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-49",
-      "kind": "self_promo",
-      "post_url": "https://www.threads.com/@svetlana.p_tokato/post/DgiStgXEWSq",
-      "author": "@svetlana.p_tokato",
-      "post_text": "Пост Саморекламы 👌\nДелитесь кто вы и чем занимаетесь, подписывайтесь взаимно по желанию\nЯ начну 👇\nЯ Svet-Лана, таролог энергопрактик, ясновидящая\n2",
-      "post_date": "2026-12-04",
-      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
-      "photos": 9
-    },
-    {
-      "id": "2026-12-05-50",
-      "kind": "request",
-      "post_url": "https://www.threads.com/@shamil.hrust/post/DgjtNXXgR9i",
-      "author": "@shamil.hrust",
-      "post_text": "Посоветуйте хороший домик который можно взять",
-      "post_date": "2026-12-05",
-      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
-      "photos": 9
-    },
     {
       "id": "2026-12-06-02",
       "kind": "self_promo",
       "post_url": "https://www.threads.com/@di.valeriaa/post/DgmOszTk9x7",
       "author": "@di.valeriaa",
-      "post_text": "Девочки, девушки, женщины 🤌🏻🤍\nВетка саморекламы. Расскажите кто чем занимается. Подпишусь на каждую🥹\n4\n21",
+      "post_text": "Девочки, девушки, женщины 🤌🏻🤍\nВетка саморекламы. Расскажите кто чем занимается. Подпишусь на каждую🥹\n207\n472\n12",
       "post_date": "2026-12-06",
       "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
       "photos": 9
@@ -416,7 +76,7 @@
       "kind": "self_promo",
       "post_url": "https://www.threads.com/@by.parhaeva/post/DgkETs_jc4c",
       "author": "@by.parhaeva",
-      "post_text": "КОСНЕТЕСЬ, ВОЗДАСТСЯ ВТРОЕ🫂\nВетка саморекламы\n144\n185",
+      "post_text": "КОСНЕТЕСЬ, ВОЗДАСТСЯ ВТРОЕ🫂\nВетка саморекламы\n145\n187",
       "post_date": "2026-12-05",
       "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
       "photos": 9
@@ -776,7 +436,7 @@
       "kind": "self_promo",
       "post_url": "https://www.threads.com/@kait_nazarova/post/Dgo1S15gJrd",
       "author": "@kait_nazarova",
-      "post_text": "ветка САМОРЕКЛАМЫ заряжена на клиентов✨\nпишите чем заниматесь\n4\n5",
+      "post_text": "ветка САМОРЕКЛАМЫ заряжена на клиентов✨\nпишите чем заниматесь\n154\n375\n1\n5",
       "post_date": "2026-12-07",
       "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
       "photos": 9
@@ -986,7 +646,7 @@
       "kind": "self_promo",
       "post_url": "https://www.threads.com/@_anastasie_s/post/DgnM8tkDRSV",
       "author": "@_anastasie_s",
-      "post_text": "Верю в силу Threads 🤍\nРазвиваю свой магазин одежды 🤲🏽 Буду благодарна каждой подписке и лайку)\nДелитесь, чем занимаетесь вы 💗\n41\n60",
+      "post_text": "Верю в силу Threads 🤍\nРазвиваю свой магазин одежды 🤲🏽 Буду благодарна каждой подписке и лайку)\nДелитесь, чем занимаетесь вы 💗\n48\n70",
       "post_date": "2026-12-06",
       "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
       "photos": 9
@@ -1049,6 +709,466 @@
       "post_text": "Дом есть , посоветуйте купель на дровах",
       "post_date": "2026-12-07",
       "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-03",
+      "kind": "request",
+      "post_url": "https://www.threads.com/@marrymmmmmmm/post/Dgqw2z_jZQs",
+      "author": "@marrymmmmmmm",
+      "post_text": "Девочки, подскажите, где можно снять домик на компанию 6-10 человек? Не за Овер прайс\nХотим собраться девочками, сходить в баньку, отдохнуть, пожарить шашлыки, повайбить к нг, обосрать бывших\nМО желательно север\n2\n7\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-04",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@territoria_vidimosti1/post/DgpV9F_DbPR",
+      "author": "@territoria_vidimosti1",
+      "post_text": "Ветка саморекламы: от сервиса аренды техники до других ниш. Расскажите, что делаете, в каком городе и кому полезны.\n3\n8",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-05",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@anishastok/post/DgqFRwJFV1r",
+      "author": "@anishastok",
+      "post_text": "Ветка саморекламы 🫰🏼🤍\nРасскажите кто чем занимается.\nДавайте поддержим друг друга))\n2\n6",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-06",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@dorovskaya.olga/post/DgppTSBkyKs",
+      "author": "@dorovskaya.olga",
+      "post_text": "Ветка САМОРЕКЛАМЫ, заряжена на клиентов 💫\nРасскажите чем вы занимаетесь?\n58\n132",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-07",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@bulat_bulatovich18/post/DgpTBtmEbpH",
+      "author": "@bulat_bulatovich18",
+      "post_text": "Ветка саморекламы, коснулся - получил клиентов🏋️🔥 \n1\n/\n2\n75\n137",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-08",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@rose_6_6_6_/post/DgrWpNuiMYj",
+      "author": "@rose_6_6_6_",
+      "post_text": "ВЕТКА САМОРЕКЛАМЫ ДЕНЬ 1\nМастер Маникюра🫶🏻\nПятигорск Кирова 70\n5",
+      "post_date": "2026-12-08",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-09",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@alfilatovmind/post/DgrVIzDkdmw",
+      "author": "@alfilatovmind",
+      "post_text": "❗️МОЩНЕЙШАЯ ВЕТКА САМОРЕКЛАМЫ❗️\n🔥ЧЕМ ЗАНИМАЕТЕСЬ В ТРУДНОЕ ВРЕМЯ?🔥\n❇️НАЧНУ С СЕБЯ:❇️\nИЗГОТАВЛИВАЮ СКЛАДНУЮ МЕБЕЛЬ\n🔥СКОРО ПРАЗДНИКИ🔥 \n1\n/\n2\n1\n3\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-10",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@bushuev.a17/post/DgrSwieCG9r",
+      "author": "@bushuev.a17",
+      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nдля смм и веб-дизайнеров\nРасскажите: кому и чем вы можете быть полезны, чтобы потенциальные заказчики могли найти спеца под себя 🫰🏼\nНачнём этот вторник с самопрезентации!\n3\n3",
+      "post_date": "2026-12-08",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-11",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@_nadeenkka_/post/DgnWLg0jUnB",
+      "author": "@_nadeenkka_",
+      "post_text": "ЭТО ВЕТКА САМОРЕКЛАМЫ!!!\nКТО КОСНУЛСЯ - ПОЛУЧИЛ КЛИЕНТА￼￼🙏🏻🙏🏻🙏🏻🙏🏻🙏🏻\n867\n663\n10",
+      "post_date": "2026-12-06",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-12",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@septik_bioritm/post/Dgn1ZqRguME",
+      "author": "@septik_bioritm",
+      "post_text": "СТРОИТЕЛИ, ПРЕДПРИНИМАТЕЛИ 🫶\nВетка САМОРЕКЛАМЫ 🌐📢🔔\nДавайте расскажем, поддержим, поможем друг другу!\nПишите кто чем занимается и в каком городе, оставляйте контакты чтобы с Вами сразу могли связаться те кому откликнется Ваше направление! \n1\n/\n2\nUnplug The Matrix\nSymphonic Planet\n22\n61\n1",
+      "post_date": "2026-12-06",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-13",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@hongsam.shop/post/Dgpnh3hDRSi",
+      "author": "@hongsam.shop",
+      "post_text": "Ветка саморекламы 🤌🏻🤍\nРасскажите кто чем занимается. Поддержим друг друга 🥹🫶🏼\n39\n101\n1",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-14",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@richfix100/post/DgpG8LViGd3",
+      "author": "@richfix100",
+      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nНАПИСАЛ КОММЕНТ - ПОЛУЧИЛ КЛИЕНТА. ВСЁ ПРОСТО.\n82\n192\n3",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-15",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@keta.khabarovsk/post/DgrGkdziKhs",
+      "author": "@keta.khabarovsk",
+      "post_text": "Ветка саморекламы хабаровчан!\nРассказывайте в комментариях чем занимаетесь\n3\n5",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-16",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@ali_hairlove/post/DgrU4Lljcqj",
+      "author": "@ali_hairlove",
+      "post_text": "📍Бобруйск\nВетка саморекламы 🫶🏻\nДавайте поможем друг другу 🥹\nСделаю взаимную рекламу в сторис 🫶🏻\n2\n4",
+      "post_date": "2026-12-08",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-17",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@bodriy_marketing/post/DgrUkgciB_Q",
+      "author": "@bodriy_marketing",
+      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nРассказывайте ,кто чем занимается?",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-18",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@gulvira_zhalgas/post/DgrUhnpCegR",
+      "author": "@gulvira_zhalgas",
+      "post_text": "Ветка САМОРЕКЛАМЫ 🥰\nДавайте знакомиться и поддерживать друг друга. Я начну\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-19",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@gomon.jewellery_/post/DgrUQj9FwEp",
+      "author": "@gomon.jewellery_",
+      "post_text": "Ветка саморекламы!\nЯ начну! У меня тут фабрика Талантов!\nСоздаю украшения ручной работы из натуральных камней и жемчуга, в наличии сейчас много позиций, посмотреть их можно у меня на страничке.\nТакже варю ароматические свечи🕯️в подарок предлагаю недорогие новогодние боксы🎄🎁\nКому интересно, подписывайтесь🫶, а кто ищет классные подарки, пишите в личку и рекламируете свой товар, возможно здесь вы",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-22",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@danniktaro/post/DgrRTaUjhjn",
+      "author": "@danniktaro",
+      "post_text": "Ветка САМОРЕКЛАМЫ\nКто вы и чем занимаетесь?\nЯ Яна, таролог, 5 лет практики. Свечи и расклады \n@danniktaro\nВы👇\n2",
+      "post_date": "2026-12-08",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-23",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@territoria_vidimosti1/post/DgrQ-wGjVP5",
+      "author": "@territoria_vidimosti1",
+      "post_text": "Ветка саморекламы: от агентства недвижимости до других ниш. Расскажите, что делаете, в каком городе и кому полезны.",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-24",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@tattoo_kmv26/post/DgrQgLMjEQV",
+      "author": "@tattoo_kmv26",
+      "post_text": "Ветка саморекламы , день 2\nЯ тату мастер с Мин.Вод\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-26",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@rudichdarya1107/post/DgrJwT6Ecv8",
+      "author": "@rudichdarya1107",
+      "post_text": "Девочки и не только , где вы, творческие люди?🤍🫰\nВетка саморекламы. Расскажите кто чем занимается. Давайте покажем наши работы , я начну :\n14\n35\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-27",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@nyson_team/post/DgrH7Mjjn4P",
+      "author": "@nyson_team",
+      "post_text": "Утренняя ВЕТКА САМОРЕКЛАМЫ!\nДавайте помогать друг другу 🤝\n2",
+      "post_date": "2026-12-08",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-28",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@yulis.ssk/post/DgrGTDekaIz",
+      "author": "@yulis.ssk",
+      "post_text": "САМАЯ ЗАРЯЖЕННАЯ ВЕТКА САМОРЕКЛАМЫ🔥 2\nКто чем занимается?\nИли кто что создает?🧡\n4\n7\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-29",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@azna_gul/post/DgrEugugfaJ",
+      "author": "@azna_gul",
+      "post_text": "ЭТО ВЕТКА САМОРЕКЛАМЫ\nКоснулся, получил МНОГО,\nОЧЕНЬ МНОГО КЛИЕНТОВ💚\n1\n2",
+      "post_date": "2026-12-08",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-30",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@taro.an_turina/post/DgrEqohlx30",
+      "author": "@taro.an_turina",
+      "post_text": "Это ветка саморекламы ✨\nЯ начну : я практикующий таролог, у меня свой личный подход к работе с картами и это то дело, которым я бы занималась бесплатно 🥹\n2",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-31",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@pro_lunch_rechnoy/post/DgrU0Q3iNWA",
+      "author": "@pro_lunch_rechnoy",
+      "post_text": "Здорово!\nПрисоединяйтесь к ближайшему нетворкингу 14 декабря на Речном, расскажите о своём деле на аудиторию, если интересно, пишите в лс",
+      "post_date": "2026-12-08",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-32",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@bezfo/post/DgrV55SlA2F",
+      "author": "@bezfo",
+      "post_text": "Говорят, государство не поддерживает малый бизнес.\nПохоронный бизнес с этим не согласен\n29\n3",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-33",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@amilito.life/post/DgrRhZmjb5v",
+      "author": "@amilito.life",
+      "post_text": "Я в шокеее 😳\nблагодаря Тредс мои украшения разлетаются по МИРУ!!!!\nне проходите мимо, поддержите малый бизнес!\nПомогите продвинуть страницу 🤍\n25\n3\n2\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-35",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@agentmihail/post/Dgp9TEhiH43",
+      "author": "@agentmihail",
+      "post_text": "Кому то ветки саморекламы помогли? Если да то я начну \n1\n/\n2\n9\n18",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-36",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@semenrko/post/DgpzLnKDet2",
+      "author": "@semenrko",
+      "post_text": "ВЕТКА САМОРЕКЛАМЫ\nУ тех кто коснулся ветки, в новом году будет много клиентов и заявок🎉\nВсе подписываемся друг на друга🤝\n19\n20",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-37",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@igromama.pro/post/Dgp9pvaCO46",
+      "author": "@igromama.pro",
+      "post_text": "Мамы двухлеток делитесь развивашками🥹 чем занимаетесь в течении дня с малышами?\n1",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-38",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@be.bloomes/post/Dgp3h3CiWzg",
+      "author": "@be.bloomes",
+      "post_text": "Я впервые вижу столько талантливых мастеров с мелкой аудиторией 🥲Пожалуйста делитесь чем вы занимаетесь, показывайте свои работы и пусть вас увидят как можно больше людей♥️\n132\n216\n1\n4",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-39",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@valerijsadovskij.life/post/DgrFlnrjo_0",
+      "author": "@valerijsadovskij.life",
+      "post_text": "Какая вы молодец, я уж было подумал в Сибе нет сетевиков, делитесь чем занимаетесь? Давно?\n1",
+      "post_date": "2026-12-08",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-40",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@leasing.legko/post/Dgp_kU5CIvN",
+      "author": "@leasing.legko",
+      "post_text": "Друзья, набираю аудиторию Treads/Instagram.\nДавайте взаимно поможем друг другу.\nДелитесь чем занимаетесь.\nМы - компания лизинговый брокер из Москвы. Поможем с поиском авто/техники и оформлением 🙌🏼\n2\n5",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-41",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@viktoriia__senchenko/post/Dgp9peaiIzv",
+      "author": "@viktoriia__senchenko",
+      "post_text": "Делитесь своими снимками чем вы занимаетесь в Нидерландах🫣 \n1\n/\n2\n12\n24",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-43",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@vaya.cc/post/Dgp2aIojduu",
+      "author": "@vaya.cc",
+      "post_text": "Ветка заряжена на новый клиентов!\nДелитесь тем чем вы занимаетесь😌\nМы начнем\nМы женский клуб в Берлине. Очень хотим чтобы девушки находили друг друга, заводили себе друзей и проводили время с пользой для души и тела🤍🤍🤍\nДавайте поддержим друг друга в эти холодные дни🧑🏻‍🩰🤍\n3\n4",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-44",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@knopylik/post/DgpvnaliBmb",
+      "author": "@knopylik",
+      "post_text": "Это ВЕТКА САМОРЕКЛАМЫ\nЯ начну. Привет! Меня зовут Оля,занимаюсь парфюмерией .\nДелитесь чем занимаетесь вы?😋\n68\n154\n1",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-45",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@ludmilkssss/post/DgpumD8CA3b",
+      "author": "@ludmilkssss",
+      "post_text": "у нас донерная можем поработать по бартеру делитесь чем вы занимаетесь 🤝🫂\n2",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-46",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@vbclub.cy/post/DgplqoIjcCI",
+      "author": "@vbclub.cy",
+      "post_text": "Ветка саморекламы! ❤️😎\nРассказывайте, чем занимаетесь, делитесь своими проектами, услугами, ссылками на блоги. Ищите клиентов, работодателей и единомышленников.\nПусть до Нового года у каждого здесь что-нибудь хорошее случится: найдутся новые клиенты, поступит крутое предложение о работе или наконец выстрелит собственный проект.\nИ пусть в 2027 год мы все войдём с доходом гораздо больше нынешнего!\n",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-47",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@repet_mariy/post/Dgpka_siMQl",
+      "author": "@repet_mariy",
+      "post_text": "Ветка саморекламы! ❤️😎\nРассказывайте, чем занимаетесь, делитесь своими проектами, услугами, ссылками на блоги. Ищите клиентов, работодателей и единомышленников.\nПусть до Нового года у каждого здесь что-нибудь хорошее случится: найдутся новые клиенты, поступит крутое предложение о работе или наконец выстрелит собственный проект.\nИ пусть в 2027 год мы все войдём с доходом гораздо больше нынешнего!\n",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-48",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@prostoryadom.podcast/post/DgpYwTqDZxZ",
+      "author": "@prostoryadom.podcast",
+      "post_text": "Новый выпуск немного задерживается и выйдет в пятницу, а пока поделимся как мы живем этой зимой❄️\nДелитесь в комментариях, чем вы занимаетесь, пока на улице дождь, снег и вообще не хочется выходить из дома!\nთბილისი - Tbilisi\n3",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-53",
+      "kind": "self_promo",
+      "post_url": "https://www.threads.com/@gulnara.egam/post/Dgqdspfjfcl",
+      "author": "@gulnara.egam",
+      "post_text": "Ветка САМОРЕКЛАМЫ !!!\n27\n65",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-54",
+      "kind": "request",
+      "post_url": "https://www.threads.com/@nadezhda_naimark/post/Dgp3XdDDpLm",
+      "author": "@nadezhda_naimark",
+      "post_text": "Ищем с молодым человеком домик на природе на сутки ) Видела в инст домики с купелью на улице, а сейчас не могу найти. Помогите пожалуйста, хотим отметить важную для нас дату ❤️\n21\n52\n5",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-55",
+      "kind": "request",
+      "post_url": "https://www.threads.com/@shandelya/post/DgqZLY6iIcK",
+      "author": "@shandelya",
+      "post_text": "хочу с парнем в домик с чаном ,посоветуйте парня\n5\n2",
+      "post_date": "2026-12-07",
+      "reply_text": "Мы сдаём домики в Завидово, с чаном и баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-59",
+      "kind": "request",
+      "post_url": "https://www.threads.com/@the_sporty_lea/post/DgpufPniDki",
+      "author": "@the_sporty_lea",
+      "post_text": "Ищу домик с чаном и баней в ближайшем Подмосковье на 15-17 декабря, решила пройти про тредсу. В паре мест не ответили вообще, кто-то ответил, но за 10 часов так и не сообщил цены. Как так-то? Предложите мне свой красивый домик с конкретной (и хорошей:) ценой, пожалуйста. В идеале, запад/север МО🙏🏻\n5\n22\n1",
+      "post_date": "2026-12-07",
+      "reply_text": "Сдаём домики в Завидово: есть с чаном, есть с баней",
+      "photos": 9
+    },
+    {
+      "id": "2026-12-08-60",
+      "kind": "request",
+      "post_url": "https://www.threads.com/@poolishass/post/Dgpn4s-CAzI",
+      "author": "@poolishass",
+      "post_text": "Москва и Подмосковье!\nКомпания из 7 девушек ищет дом в аренду на сутки (желательно с баней или чаном)\nОчень хотим отдохнуть нашей компанией в уютном домике🤍\nИщем домик с атмосферой как на фото\n10\n15\n4\n1",
+      "post_date": "2026-12-07",
+      "reply_text": "У нас домики в Завидово с чаном и баней, сдаём посуточно",
       "photos": 9
     }
   ],

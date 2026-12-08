@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-07T07:15:43.301Z",
+  "checked_at": "2026-12-08T07:14:56.789Z",
   "period": "Последние 30 дней",
-  "views": 1001,
+  "views": 998,
   "viewers": 418,
-  "followers_net": 3,
+  "followers_net": 2,
   "interactions": 12,
   "links": [
     {
@@ -141,11 +141,11 @@
         "pct": 3
       },
       {
-        "name": "Балашиха",
+        "name": "Казань",
         "pct": 2
       },
       {
-        "name": "Казань",
+        "name": "Балашиха",
         "pct": 2
       }
     ],
@@ -201,14 +201,14 @@
     },
     {
       "name": "Art Threads",
+      "n": 8
+    },
+    {
+      "name": "Psychology Threads",
       "n": 7
     },
     {
       "name": "Travel Threads",
-      "n": 6
-    },
-    {
-      "name": "Psychology Threads",
       "n": 6
     },
     {
@@ -243,20 +243,20 @@
       "viewers": 3444
     },
     {
-      "day": "Sunday",
-      "time": "9 PM - 12 AM",
-      "viewers": 3407
-    },
-    {
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
       "viewers": 3359
+    },
+    {
+      "day": "Wednesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 2519
     }
   ],
   "change": {
     "views": -97,
     "viewers": -98,
-    "followers_net": 2,
+    "followers_net": 1,
     "interactions": -98
   }
 }
