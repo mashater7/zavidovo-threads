@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-08T07:14:56.789Z",
+  "checked_at": "2026-12-09T07:16:06.907Z",
   "period": "Последние 30 дней",
-  "views": 998,
-  "viewers": 418,
+  "views": 4783,
+  "viewers": 2509,
   "followers_net": 2,
-  "interactions": 12,
+  "interactions": 104,
   "links": [
     {
       "title": "Забронировать домик",
       "clicks": 18
     }
   ],
-  "viewers_followers": 46,
-  "viewers_nonfollowers": 372,
+  "viewers_followers": 61,
+  "viewers_nonfollowers": 2448,
   "followers": 186,
   "viewers_demo": {
     "countries": [
@@ -108,19 +108,19 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 80
+        "pct": 72
       },
       {
         "name": "Казахстан",
-        "pct": 7
+        "pct": 6
       },
       {
         "name": "Украина",
-        "pct": 3
+        "pct": 2
       },
       {
         "name": "Беларусь",
-        "pct": 3
+        "pct": 2
       },
       {
         "name": "Узбекистан",
@@ -130,22 +130,22 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 25
+        "pct": 24
       },
       {
         "name": "Химки, Московская область",
-        "pct": 9
+        "pct": 8
       },
       {
         "name": "Санкт-Петербург",
         "pct": 3
       },
       {
-        "name": "Казань",
+        "name": "Новосибирск, Новосибирская обл.",
         "pct": 2
       },
       {
-        "name": "Балашиха",
+        "name": "Ростов-на-Дону",
         "pct": 2
       }
     ],
@@ -230,18 +230,9 @@
     {
       "name": "Threads",
       "n": 3
-    },
-    {
-      "name": "дизайн",
-      "n": 3
     }
   ],
   "peak": [
-    {
-      "day": "Monday",
-      "time": "9 PM - 12 AM",
-      "viewers": 3444
-    },
     {
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
@@ -251,12 +242,17 @@
       "day": "Wednesday",
       "time": "9 PM - 12 AM",
       "viewers": 2519
+    },
+    {
+      "day": "Thursday",
+      "time": "9 PM - 12 AM",
+      "viewers": 2248
     }
   ],
   "change": {
-    "views": -97,
-    "viewers": -98,
+    "views": -83,
+    "viewers": -86,
     "followers_net": 1,
-    "interactions": -98
+    "interactions": -81
   }
 }
