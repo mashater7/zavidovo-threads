@@ -1,61 +1,61 @@
 {
-  "checked_at": "2026-12-09T07:16:06.907Z",
+  "checked_at": "2026-12-10T07:15:03.834Z",
   "period": "Последние 30 дней",
-  "views": 4783,
-  "viewers": 2509,
-  "followers_net": 2,
-  "interactions": 104,
+  "views": 4915,
+  "viewers": 2568,
+  "followers_net": 21,
+  "interactions": 109,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 18
+      "clicks": 50
     }
   ],
-  "viewers_followers": 61,
-  "viewers_nonfollowers": 2448,
-  "followers": 186,
+  "viewers_followers": 64,
+  "viewers_nonfollowers": 2504,
+  "followers": 205,
   "viewers_demo": {
     "countries": [
       {
         "name": "Россия",
-        "pct": 74
+        "pct": 81
       },
       {
         "name": "Беларусь",
-        "pct": 4
+        "pct": 9
       },
       {
         "name": "Казахстан",
-        "pct": 4
+        "pct": 3
       },
       {
-        "name": "Турция",
+        "name": "Украина",
         "pct": 1
       },
       {
-        "name": "Германия",
+        "name": "Грузия",
         "pct": 1
       }
     ],
     "cities": [
       {
         "name": "Москва",
-        "pct": 22
+        "pct": 28
       },
       {
         "name": "Химки, Московская область",
-        "pct": 10
+        "pct": 11
       },
       {
         "name": "Санкт-Петербург",
         "pct": 6
       },
       {
-        "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
+        "name": "Минск",
         "pct": 4
       },
       {
-        "name": "Минск",
+        "name": "Екатеринбург",
         "pct": 3
       }
     ],
@@ -70,19 +70,19 @@
       },
       {
         "name": "25 – 34",
-        "pct": 51
+        "pct": 49
       },
       {
         "name": "35 – 44",
-        "pct": 23
+        "pct": 28
       },
       {
         "name": "45 – 54",
-        "pct": 8
+        "pct": 7
       },
       {
         "name": "55 – 64",
-        "pct": 3
+        "pct": 1
       },
       {
         "name": "65+",
@@ -92,15 +92,15 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 58
+        "pct": 57
       },
       {
         "name": "Мужской",
-        "pct": 20
+        "pct": 22
       },
       {
         "name": "Другое",
-        "pct": 23
+        "pct": 22
       }
     ]
   },
@@ -108,18 +108,18 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 72
+        "pct": 80
       },
       {
         "name": "Казахстан",
         "pct": 6
       },
       {
-        "name": "Украина",
-        "pct": 2
+        "name": "Беларусь",
+        "pct": 3
       },
       {
-        "name": "Беларусь",
+        "name": "Украина",
         "pct": 2
       },
       {
@@ -130,18 +130,18 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 24
+        "pct": 28
       },
       {
         "name": "Химки, Московская область",
-        "pct": 8
+        "pct": 9
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 3
+        "pct": 2
       },
       {
-        "name": "Новосибирск, Новосибирская обл.",
+        "name": "Казань",
         "pct": 2
       },
       {
@@ -152,11 +152,11 @@
     "age": [
       {
         "name": "18 – 24",
-        "pct": 11
+        "pct": 10
       },
       {
         "name": "25 – 34",
-        "pct": 41
+        "pct": 40
       },
       {
         "name": "35 – 44",
@@ -164,7 +164,7 @@
       },
       {
         "name": "45 – 54",
-        "pct": 6
+        "pct": 8
       },
       {
         "name": "55 – 64",
@@ -172,17 +172,17 @@
       },
       {
         "name": "65+",
-        "pct": 2
+        "pct": 1
       }
     ],
     "gender": [
       {
         "name": "Женский",
-        "pct": 63
+        "pct": 64
       },
       {
         "name": "Мужской",
-        "pct": 17
+        "pct": 16
       },
       {
         "name": "Другое",
@@ -192,52 +192,59 @@
   },
   "interests": [
     {
-      "name": "Design Threads",
-      "n": 13
-    },
-    {
-      "name": "Book Threads",
-      "n": 9
-    },
-    {
-      "name": "Art Threads",
-      "n": 8
-    },
-    {
-      "name": "Psychology Threads",
-      "n": 7
+      "name": "Путешествия",
+      "n": 32
     },
     {
       "name": "Travel Threads",
-      "n": 6
+      "n": 31
+    },
+    {
+      "name": "Dating Threads",
+      "n": 29
+    },
+    {
+      "name": "спорт",
+      "n": 27
+    },
+    {
+      "name": "бизнес",
+      "n": 24
+    },
+    {
+      "name": "Book Threads",
+      "n": 23
     },
     {
       "name": "маркетинг",
-      "n": 4
-    },
-    {
-      "name": "Книги",
-      "n": 4
+      "n": 21
     },
     {
       "name": "Психология",
-      "n": 4
+      "n": 20
     },
     {
-      "name": "Продажи",
-      "n": 4
+      "name": "AI Threads",
+      "n": 19
     },
     {
-      "name": "Threads",
-      "n": 3
+      "name": "баня",
+      "n": 18
+    },
+    {
+      "name": "Mom Threads",
+      "n": 18
+    },
+    {
+      "name": "Отдых",
+      "n": 12
+    },
+    {
+      "name": "Книги",
+      "n": 11
     }
   ],
   "peak": [
-    {
-      "day": "Tuesday",
-      "time": "9 PM - 12 AM",
-      "viewers": 3359
-    },
     {
       "day": "Wednesday",
       "time": "9 PM - 12 AM",
@@ -247,12 +254,17 @@
       "day": "Thursday",
       "time": "9 PM - 12 AM",
       "viewers": 2248
+    },
+    {
+      "day": "Tuesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 2007
     }
   ],
   "change": {
     "views": -83,
-    "viewers": -86,
-    "followers_net": 1,
-    "interactions": -81
+    "viewers": -85,
+    "followers_net": 11,
+    "interactions": -80
   }
 }
