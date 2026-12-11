@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-10T07:15:03.834Z",
+  "checked_at": "2026-12-11T07:15:09.891Z",
   "period": "Последние 30 дней",
-  "views": 4915,
-  "viewers": 2568,
-  "followers_net": 21,
+  "views": 4937,
+  "viewers": 2573,
+  "followers_net": 23,
   "interactions": 109,
   "links": [
     {
@@ -11,9 +11,9 @@
       "clicks": 50
     }
   ],
-  "viewers_followers": 64,
-  "viewers_nonfollowers": 2504,
-  "followers": 205,
+  "viewers_followers": 66,
+  "viewers_nonfollowers": 2507,
+  "followers": 206,
   "viewers_demo": {
     "countries": [
       {
@@ -123,7 +123,7 @@
         "pct": 2
       },
       {
-        "name": "Узбекистан",
+        "name": "Польша",
         "pct": 1
       }
     ],
@@ -141,11 +141,11 @@
         "pct": 2
       },
       {
-        "name": "Казань",
+        "name": "Новосибирск, Новосибирская обл.",
         "pct": 2
       },
       {
-        "name": "Ростов-на-Дону",
+        "name": "Казань",
         "pct": 2
       }
     ],
@@ -182,7 +182,7 @@
       },
       {
         "name": "Мужской",
-        "pct": 16
+        "pct": 17
       },
       {
         "name": "Другое",
@@ -192,12 +192,12 @@
   },
   "interests": [
     {
-      "name": "Путешествия",
-      "n": 32
+      "name": "Travel Threads",
+      "n": 34
     },
     {
-      "name": "Travel Threads",
-      "n": 31
+      "name": "Путешествия",
+      "n": 32
     },
     {
       "name": "Dating Threads",
@@ -208,12 +208,12 @@
       "n": 27
     },
     {
-      "name": "бизнес",
+      "name": "Book Threads",
       "n": 24
     },
     {
-      "name": "Book Threads",
-      "n": 23
+      "name": "бизнес",
+      "n": 24
     },
     {
       "name": "маркетинг",
@@ -228,28 +228,23 @@
       "n": 19
     },
     {
+      "name": "Mom Threads",
+      "n": 19
+    },
+    {
       "name": "баня",
       "n": 18
     },
     {
-      "name": "Mom Threads",
-      "n": 18
-    },
-    {
       "name": "Отдых",
-      "n": 12
+      "n": 13
     },
     {
-      "name": "Книги",
-      "n": 11
+      "name": "Москва",
+      "n": 12
     }
   ],
   "peak": [
-    {
-      "day": "Wednesday",
-      "time": "9 PM - 12 AM",
-      "viewers": 2519
-    },
     {
       "day": "Thursday",
       "time": "9 PM - 12 AM",
@@ -259,12 +254,17 @@
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
       "viewers": 2007
+    },
+    {
+      "day": "Wednesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 1940
     }
   ],
   "change": {
     "views": -83,
     "viewers": -85,
-    "followers_net": 11,
+    "followers_net": 13,
     "interactions": -80
   }
 }
