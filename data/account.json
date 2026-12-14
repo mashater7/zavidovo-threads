@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-13T07:15:29.182Z",
+  "checked_at": "2026-12-14T07:14:49.401Z",
   "period": "Последние 30 дней",
-  "views": 5031,
-  "viewers": 2613,
+  "views": 5099,
+  "viewers": 2615,
   "followers_net": 23,
-  "interactions": 110,
+  "interactions": 111,
   "links": [
     {
       "title": "Забронировать домик",
       "clicks": 50
     }
   ],
-  "viewers_followers": 66,
-  "viewers_nonfollowers": 2547,
+  "viewers_followers": 67,
+  "viewers_nonfollowers": 2548,
   "followers": 206,
   "viewers_demo": {
     "countries": [
@@ -130,22 +130,22 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 30
+        "pct": 29
       },
       {
         "name": "Химки, Московская область",
-        "pct": 8
+        "pct": 9
       },
       {
         "name": "Ростов-на-Дону",
         "pct": 3
       },
       {
-        "name": "Санкт-Петербург",
+        "name": "Казань",
         "pct": 2
       },
       {
-        "name": "Новосибирск, Новосибирская обл.",
+        "name": "Санкт-Петербург",
         "pct": 2
       }
     ],
@@ -156,7 +156,7 @@
       },
       {
         "name": "25 – 34",
-        "pct": 40
+        "pct": 41
       },
       {
         "name": "35 – 44",
@@ -192,6 +192,10 @@
   },
   "interests": [
     {
+      "name": "Dating Threads",
+      "n": 33
+    },
+    {
       "name": "Travel Threads",
       "n": 33
     },
@@ -200,32 +204,28 @@
       "n": 32
     },
     {
-      "name": "Dating Threads",
-      "n": 30
-    },
-    {
       "name": "спорт",
       "n": 28
+    },
+    {
+      "name": "Book Threads",
+      "n": 25
     },
     {
       "name": "бизнес",
       "n": 25
     },
     {
-      "name": "Book Threads",
-      "n": 24
+      "name": "Business Threads",
+      "n": 22
     },
     {
       "name": "маркетинг",
       "n": 22
     },
     {
-      "name": "Business Threads",
-      "n": 21
-    },
-    {
       "name": "AI Threads",
-      "n": 21
+      "n": 22
     },
     {
       "name": "Психология",
@@ -241,7 +241,7 @@
     },
     {
       "name": "Москва",
-      "n": 12
+      "n": 13
     }
   ],
   "peak": [
