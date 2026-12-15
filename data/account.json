@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-14T07:14:49.401Z",
+  "checked_at": "2026-12-15T07:16:13.148Z",
   "period": "Последние 30 дней",
-  "views": 5099,
-  "viewers": 2615,
+  "views": 5127,
+  "viewers": 2621,
   "followers_net": 23,
   "interactions": 111,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 50
+      "clicks": 51
     }
   ],
-  "viewers_followers": 67,
-  "viewers_nonfollowers": 2548,
+  "viewers_followers": 69,
+  "viewers_nonfollowers": 2552,
   "followers": 206,
   "viewers_demo": {
     "countries": [
@@ -141,11 +141,11 @@
         "pct": 3
       },
       {
-        "name": "Казань",
+        "name": "Санкт-Петербург",
         "pct": 2
       },
       {
-        "name": "Санкт-Петербург",
+        "name": "Казань",
         "pct": 2
       }
     ],
@@ -192,16 +192,16 @@
   },
   "interests": [
     {
-      "name": "Dating Threads",
-      "n": 33
+      "name": "Путешествия",
+      "n": 34
     },
     {
       "name": "Travel Threads",
-      "n": 33
+      "n": 34
     },
     {
-      "name": "Путешествия",
-      "n": 32
+      "name": "Dating Threads",
+      "n": 33
     },
     {
       "name": "спорт",
@@ -209,22 +209,22 @@
     },
     {
       "name": "Book Threads",
-      "n": 25
+      "n": 26
     },
     {
       "name": "бизнес",
-      "n": 25
-    },
-    {
-      "name": "Business Threads",
-      "n": 22
+      "n": 26
     },
     {
       "name": "маркетинг",
-      "n": 22
+      "n": 23
     },
     {
       "name": "AI Threads",
+      "n": 23
+    },
+    {
+      "name": "Business Threads",
       "n": 22
     },
     {
@@ -262,9 +262,9 @@
     }
   ],
   "change": {
-    "views": -82,
-    "viewers": -85,
+    "views": -68,
+    "viewers": -73,
     "followers_net": 13,
-    "interactions": -80
+    "interactions": -51
   }
 }
