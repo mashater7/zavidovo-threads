@@ -1,18 +1,13 @@
 {
-  "checked_at": "2026-12-15T07:16:13.148Z",
+  "checked_at": "2026-12-16T07:15:22.619Z",
   "period": "Последние 30 дней",
-  "views": 5127,
-  "viewers": 2621,
-  "followers_net": 23,
-  "interactions": 111,
-  "links": [
-    {
-      "title": "Забронировать домик",
-      "clicks": 51
-    }
-  ],
-  "viewers_followers": 69,
-  "viewers_nonfollowers": 2552,
+  "views": 10899,
+  "viewers": 5713,
+  "followers_net": 22,
+  "interactions": 216,
+  "links": [],
+  "viewers_followers": 102,
+  "viewers_nonfollowers": 5611,
   "followers": 206,
   "viewers_demo": {
     "countries": [
@@ -108,15 +103,15 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 80
+        "pct": 67
       },
       {
         "name": "Казахстан",
-        "pct": 6
+        "pct": 5
       },
       {
         "name": "Беларусь",
-        "pct": 3
+        "pct": 2
       },
       {
         "name": "Украина",
@@ -130,15 +125,15 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 29
+        "pct": 24
       },
       {
         "name": "Химки, Московская область",
-        "pct": 9
+        "pct": 7
       },
       {
         "name": "Ростов-на-Дону",
-        "pct": 3
+        "pct": 2
       },
       {
         "name": "Санкт-Петербург",
@@ -160,7 +155,7 @@
       },
       {
         "name": "35 – 44",
-        "pct": 37
+        "pct": 36
       },
       {
         "name": "45 – 54",
@@ -192,20 +187,20 @@
   },
   "interests": [
     {
-      "name": "Путешествия",
-      "n": 34
+      "name": "Dating Threads",
+      "n": 35
     },
     {
       "name": "Travel Threads",
-      "n": 34
+      "n": 35
     },
     {
-      "name": "Dating Threads",
+      "name": "Путешествия",
       "n": 33
     },
     {
       "name": "спорт",
-      "n": 28
+      "n": 29
     },
     {
       "name": "Book Threads",
@@ -236,11 +231,11 @@
       "n": 19
     },
     {
-      "name": "Отдых",
-      "n": 13
+      "name": "Москва",
+      "n": 14
     },
     {
-      "name": "Москва",
+      "name": "Отдых",
       "n": 13
     }
   ],
@@ -256,15 +251,15 @@
       "viewers": 1940
     },
     {
-      "day": "Monday",
-      "time": "9 PM - 12 AM",
-      "viewers": 1752
+      "day": "Thursday",
+      "time": "12 PM - 3 PM",
+      "viewers": 1716
     }
   ],
   "change": {
-    "views": -68,
-    "viewers": -73,
-    "followers_net": 13,
-    "interactions": -51
+    "views": -28,
+    "viewers": -39,
+    "followers_net": 12,
+    "interactions": 5
   }
 }
