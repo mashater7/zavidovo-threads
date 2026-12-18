@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-17T07:15:30.116Z",
+  "checked_at": "2026-12-18T07:16:43.310Z",
   "period": "Последние 30 дней",
-  "views": 14361,
-  "viewers": 7494,
-  "followers_net": 62,
-  "interactions": 269,
+  "views": 19273,
+  "viewers": 9472,
+  "followers_net": 69,
+  "interactions": 364,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 7
+      "clicks": 18
     }
   ],
-  "viewers_followers": 110,
-  "viewers_nonfollowers": 7384,
-  "followers": 246,
+  "viewers_followers": 131,
+  "viewers_nonfollowers": 9341,
+  "followers": 252,
   "viewers_demo": {
     "countries": [
       {
@@ -108,7 +108,7 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 79
+        "pct": 76
       },
       {
         "name": "Казахстан",
@@ -124,13 +124,13 @@
       },
       {
         "name": "Германия",
-        "pct": 2
+        "pct": 1
       }
     ],
     "cities": [
       {
         "name": "Москва",
-        "pct": 30
+        "pct": 29
       },
       {
         "name": "Химки, Московская область",
@@ -138,7 +138,7 @@
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 2
+        "pct": 3
       },
       {
         "name": "Ростов-на-Дону",
@@ -152,7 +152,7 @@
     "age": [
       {
         "name": "18 – 24",
-        "pct": 9
+        "pct": 10
       },
       {
         "name": "25 – 34",
@@ -193,58 +193,54 @@
   "interests": [
     {
       "name": "Travel Threads",
-      "n": 74
-    },
-    {
-      "name": "Dating Threads",
-      "n": 73
+      "n": 96
     },
     {
       "name": "Путешествия",
-      "n": 73
+      "n": 93
+    },
+    {
+      "name": "Dating Threads",
+      "n": 87
     },
     {
       "name": "Book Threads",
-      "n": 55
-    },
-    {
-      "name": "спорт",
-      "n": 52
-    },
-    {
-      "name": "Business Threads",
-      "n": 51
+      "n": 71
     },
     {
       "name": "Психология",
-      "n": 50
+      "n": 64
+    },
+    {
+      "name": "Business Threads",
+      "n": 61
+    },
+    {
+      "name": "спорт",
+      "n": 58
     },
     {
       "name": "AI Threads",
-      "n": 48
+      "n": 57
     },
     {
       "name": "бизнес",
-      "n": 47
+      "n": 55
     },
     {
       "name": "маркетинг",
-      "n": 38
+      "n": 49
     },
     {
       "name": "Москва",
-      "n": 27
-    },
-    {
-      "name": "баня",
-      "n": 25
+      "n": 32
     }
   ],
   "peak": [
     {
       "day": "Wednesday",
-      "time": "9 PM - 12 AM",
-      "viewers": 1940
+      "time": "12 PM - 3 PM",
+      "viewers": 2041
     },
     {
       "day": "Tuesday",
@@ -258,9 +254,9 @@
     }
   ],
   "change": {
-    "views": -4,
-    "viewers": -20,
-    "followers_net": 34,
-    "interactions": 31
+    "views": 29,
+    "viewers": 1,
+    "followers_net": 38,
+    "interactions": 78
   }
 }
