@@ -1,62 +1,62 @@
 {
-  "checked_at": "2026-12-19T07:14:30.880Z",
+  "checked_at": "2026-12-20T07:16:35.166Z",
   "period": "Последние 30 дней",
-  "views": 21934,
-  "viewers": 10896,
-  "followers_net": 86,
-  "interactions": 405,
+  "views": 22139,
+  "viewers": 10933,
+  "followers_net": 88,
+  "interactions": 406,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 50
+      "clicks": 66
     }
   ],
-  "viewers_followers": 133,
-  "viewers_nonfollowers": 10763,
-  "followers": 269,
+  "viewers_followers": 137,
+  "viewers_nonfollowers": 10796,
+  "followers": 272,
   "viewers_demo": {
     "countries": [
       {
         "name": "Россия",
-        "pct": 87
+        "pct": 90
       },
       {
         "name": "Беларусь",
-        "pct": 5
+        "pct": 3
       },
       {
         "name": "Казахстан",
-        "pct": 2
+        "pct": 1
       },
       {
         "name": "Германия",
         "pct": 1
       },
       {
-        "name": "Украина",
+        "name": "Нидерланды",
         "pct": 1
       }
     ],
     "cities": [
       {
         "name": "Москва",
-        "pct": 33
+        "pct": 38
       },
       {
         "name": "Химки, Московская область",
-        "pct": 14
+        "pct": 16
       },
       {
         "name": "Санкт-Петербург",
-        "pct": 4
-      },
-      {
-        "name": "Минск",
-        "pct": 2
+        "pct": 3
       },
       {
         "name": "г. Новый Уренгой, Ямало-Ненецкий АО",
         "pct": 2
+      },
+      {
+        "name": "Екатеринбург",
+        "pct": 1
       }
     ],
     "age": [
@@ -66,11 +66,11 @@
       },
       {
         "name": "18 – 24",
-        "pct": 14
+        "pct": 13
       },
       {
         "name": "25 – 34",
-        "pct": 49
+        "pct": 48
       },
       {
         "name": "35 – 44",
@@ -78,11 +78,11 @@
       },
       {
         "name": "45 – 54",
-        "pct": 7
+        "pct": 8
       },
       {
         "name": "55 – 64",
-        "pct": 1
+        "pct": 2
       },
       {
         "name": "65+",
@@ -92,11 +92,11 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 56
+        "pct": 55
       },
       {
         "name": "Мужской",
-        "pct": 23
+        "pct": 25
       },
       {
         "name": "Другое",
@@ -108,7 +108,7 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 81
+        "pct": 82
       },
       {
         "name": "Казахстан",
@@ -119,12 +119,12 @@
         "pct": 2
       },
       {
-        "name": "Германия",
+        "name": "Украина",
         "pct": 2
       },
       {
-        "name": "Украина",
-        "pct": 2
+        "name": "Германия",
+        "pct": 1
       }
     ],
     "cities": [
@@ -134,14 +134,14 @@
       },
       {
         "name": "Химки, Московская область",
-        "pct": 10
+        "pct": 11
       },
       {
         "name": "Санкт-Петербург",
         "pct": 3
       },
       {
-        "name": "Ростов-на-Дону",
+        "name": "Балашиха",
         "pct": 2
       },
       {
@@ -178,7 +178,7 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 62
+        "pct": 63
       },
       {
         "name": "Мужской",
@@ -193,51 +193,51 @@
   "interests": [
     {
       "name": "Путешествия",
-      "n": 129
+      "n": 144
     },
     {
       "name": "Dating Threads",
-      "n": 128
+      "n": 140
     },
     {
       "name": "Travel Threads",
-      "n": 125
+      "n": 138
     },
     {
       "name": "Book Threads",
-      "n": 88
+      "n": 96
     },
     {
       "name": "Психология",
-      "n": 85
+      "n": 91
     },
     {
       "name": "спорт",
-      "n": 76
+      "n": 87
     },
     {
       "name": "Business Threads",
-      "n": 71
+      "n": 81
     },
     {
       "name": "AI Threads",
-      "n": 71
+      "n": 81
     },
     {
       "name": "бизнес",
-      "n": 67
+      "n": 72
     },
     {
       "name": "маркетинг",
-      "n": 57
+      "n": 58
     },
     {
       "name": "Москва",
-      "n": 45
+      "n": 49
     },
     {
       "name": "Музыка",
-      "n": 41
+      "n": 44
     }
   ],
   "peak": [
@@ -259,8 +259,8 @@
   ],
   "change": {
     "views": 47,
-    "viewers": 16,
-    "followers_net": 47,
-    "interactions": 98
+    "viewers": 17,
+    "followers_net": 48,
+    "interactions": 96
   }
 }
