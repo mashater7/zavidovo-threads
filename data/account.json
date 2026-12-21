@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-20T07:16:35.166Z",
+  "checked_at": "2026-12-21T07:15:16.023Z",
   "period": "Последние 30 дней",
-  "views": 22139,
-  "viewers": 10933,
-  "followers_net": 88,
-  "interactions": 406,
+  "views": 22086,
+  "viewers": 10920,
+  "followers_net": 89,
+  "interactions": 404,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 66
+      "clicks": 67
     }
   ],
-  "viewers_followers": 137,
-  "viewers_nonfollowers": 10796,
-  "followers": 272,
+  "viewers_followers": 135,
+  "viewers_nonfollowers": 10785,
+  "followers": 273,
   "viewers_demo": {
     "countries": [
       {
@@ -130,7 +130,7 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 30
+        "pct": 31
       },
       {
         "name": "Химки, Московская область",
@@ -141,11 +141,11 @@
         "pct": 3
       },
       {
-        "name": "Балашиха",
+        "name": "Казань",
         "pct": 2
       },
       {
-        "name": "Казань",
+        "name": "Балашиха",
         "pct": 2
       }
     ],
@@ -156,7 +156,7 @@
       },
       {
         "name": "25 – 34",
-        "pct": 43
+        "pct": 42
       },
       {
         "name": "35 – 44",
@@ -193,35 +193,35 @@
   "interests": [
     {
       "name": "Путешествия",
+      "n": 146
+    },
+    {
+      "name": "Travel Threads",
       "n": 144
     },
     {
       "name": "Dating Threads",
-      "n": 140
-    },
-    {
-      "name": "Travel Threads",
-      "n": 138
+      "n": 142
     },
     {
       "name": "Book Threads",
-      "n": 96
+      "n": 98
     },
     {
       "name": "Психология",
-      "n": 91
+      "n": 95
     },
     {
       "name": "спорт",
-      "n": 87
+      "n": 88
     },
     {
       "name": "Business Threads",
-      "n": 81
+      "n": 83
     },
     {
       "name": "AI Threads",
-      "n": 81
+      "n": 83
     },
     {
       "name": "бизнес",
@@ -229,7 +229,7 @@
     },
     {
       "name": "маркетинг",
-      "n": 58
+      "n": 57
     },
     {
       "name": "Москва",
@@ -237,7 +237,7 @@
     },
     {
       "name": "Музыка",
-      "n": 44
+      "n": 45
     }
   ],
   "peak": [
@@ -258,9 +258,9 @@
     }
   ],
   "change": {
-    "views": 47,
-    "viewers": 17,
+    "views": 46,
+    "viewers": 16,
     "followers_net": 48,
-    "interactions": 96
+    "interactions": 93
   }
 }
