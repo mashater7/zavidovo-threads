@@ -1,11 +1,10 @@
 {
   "changed": true,
-  "checked": "2026-12-15T00:32:42.417Z",
+  "checked": "2026-12-21T14:14:41.765Z",
   "failed": [],
-  "since": "2026-12-15",
+  "since": "2026-12-21",
   "pages": [
-    "https://developers.facebook.com/docs/threads/posts",
-    "https://developers.facebook.com/docs/threads/troubleshooting"
+    "https://developers.facebook.com/docs/threads/posts"
   ],
   "reviewed_at": "2026-11-19T12:05:49.174246+00:00",
   "reviewed_pages": [
