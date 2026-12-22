@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-21T07:15:16.023Z",
+  "checked_at": "2026-12-22T07:15:05.820Z",
   "period": "Последние 30 дней",
-  "views": 22086,
-  "viewers": 10920,
-  "followers_net": 89,
-  "interactions": 404,
+  "views": 22030,
+  "viewers": 10849,
+  "followers_net": 90,
+  "interactions": 403,
   "links": [
     {
       "title": "Забронировать домик",
       "clicks": 67
     }
   ],
-  "viewers_followers": 135,
-  "viewers_nonfollowers": 10785,
-  "followers": 273,
+  "viewers_followers": 130,
+  "viewers_nonfollowers": 10719,
+  "followers": 274,
   "viewers_demo": {
     "countries": [
       {
@@ -130,7 +130,7 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 31
+        "pct": 33
       },
       {
         "name": "Химки, Московская область",
@@ -193,7 +193,7 @@
   "interests": [
     {
       "name": "Путешествия",
-      "n": 146
+      "n": 145
     },
     {
       "name": "Travel Threads",
@@ -205,23 +205,23 @@
     },
     {
       "name": "Book Threads",
-      "n": 98
+      "n": 97
     },
     {
       "name": "Психология",
-      "n": 95
+      "n": 94
     },
     {
       "name": "спорт",
-      "n": 88
+      "n": 89
     },
     {
       "name": "Business Threads",
-      "n": 83
+      "n": 84
     },
     {
       "name": "AI Threads",
-      "n": 83
+      "n": 84
     },
     {
       "name": "бизнес",
@@ -229,11 +229,11 @@
     },
     {
       "name": "маркетинг",
-      "n": 57
+      "n": 55
     },
     {
       "name": "Москва",
-      "n": 49
+      "n": 50
     },
     {
       "name": "Музыка",
@@ -260,7 +260,7 @@
   "change": {
     "views": 46,
     "viewers": 16,
-    "followers_net": 48,
-    "interactions": 93
+    "followers_net": 49,
+    "interactions": 99
   }
 }
