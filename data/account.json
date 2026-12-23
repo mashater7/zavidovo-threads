@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-22T07:15:05.820Z",
+  "checked_at": "2026-12-23T07:15:22.801Z",
   "period": "Последние 30 дней",
-  "views": 22030,
-  "viewers": 10849,
-  "followers_net": 90,
-  "interactions": 403,
+  "views": 21923,
+  "viewers": 10787,
+  "followers_net": 86,
+  "interactions": 399,
   "links": [
     {
       "title": "Забронировать домик",
       "clicks": 67
     }
   ],
-  "viewers_followers": 130,
-  "viewers_nonfollowers": 10719,
-  "followers": 274,
+  "viewers_followers": 129,
+  "viewers_nonfollowers": 10658,
+  "followers": 272,
   "viewers_demo": {
     "countries": [
       {
@@ -130,7 +130,7 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 33
+        "pct": 32
       },
       {
         "name": "Химки, Московская область",
@@ -141,11 +141,11 @@
         "pct": 3
       },
       {
-        "name": "Казань",
+        "name": "Балашиха",
         "pct": 2
       },
       {
-        "name": "Балашиха",
+        "name": "Казань",
         "pct": 2
       }
     ],
@@ -164,7 +164,7 @@
       },
       {
         "name": "45 – 54",
-        "pct": 9
+        "pct": 10
       },
       {
         "name": "55 – 64",
@@ -205,27 +205,27 @@
     },
     {
       "name": "Book Threads",
-      "n": 97
+      "n": 96
     },
     {
       "name": "Психология",
-      "n": 94
+      "n": 91
     },
     {
       "name": "спорт",
-      "n": 89
+      "n": 88
     },
     {
       "name": "Business Threads",
-      "n": 84
+      "n": 83
     },
     {
       "name": "AI Threads",
-      "n": 84
+      "n": 83
     },
     {
       "name": "бизнес",
-      "n": 72
+      "n": 73
     },
     {
       "name": "маркетинг",
@@ -233,11 +233,11 @@
     },
     {
       "name": "Москва",
-      "n": 50
+      "n": 52
     },
     {
       "name": "Музыка",
-      "n": 45
+      "n": 44
     }
   ],
   "peak": [
@@ -258,9 +258,9 @@
     }
   ],
   "change": {
-    "views": 46,
+    "views": 48,
     "viewers": 16,
-    "followers_net": 49,
-    "interactions": 99
+    "followers_net": 46,
+    "interactions": 106
   }
 }
