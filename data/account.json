@@ -1,19 +1,19 @@
 {
-  "checked_at": "2026-12-24T07:15:30.007Z",
+  "checked_at": "2026-12-25T07:15:25.870Z",
   "period": "Последние 30 дней",
-  "views": 22030,
-  "viewers": 10846,
-  "followers_net": 87,
+  "views": 21935,
+  "viewers": 10767,
+  "followers_net": 88,
   "interactions": 401,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 67
+      "clicks": 74
     }
   ],
   "viewers_followers": 131,
-  "viewers_nonfollowers": 10715,
-  "followers": 272,
+  "viewers_nonfollowers": 10636,
+  "followers": 274,
   "viewers_demo": {
     "countries": [
       {
@@ -119,12 +119,12 @@
         "pct": 2
       },
       {
-        "name": "Украина",
+        "name": "Германия",
         "pct": 2
       },
       {
-        "name": "Германия",
-        "pct": 1
+        "name": "Украина",
+        "pct": 2
       }
     ],
     "cities": [
@@ -137,11 +137,11 @@
         "pct": 12
       },
       {
-        "name": "Балашиха",
+        "name": "Санкт-Петербург",
         "pct": 2
       },
       {
-        "name": "Санкт-Петербург",
+        "name": "Балашиха",
         "pct": 2
       },
       {
@@ -156,7 +156,7 @@
       },
       {
         "name": "25 – 34",
-        "pct": 42
+        "pct": 41
       },
       {
         "name": "35 – 44",
@@ -193,15 +193,15 @@
   "interests": [
     {
       "name": "Travel Threads",
-      "n": 147
+      "n": 152
     },
     {
       "name": "Путешествия",
-      "n": 144
+      "n": 145
     },
     {
       "name": "Dating Threads",
-      "n": 142
+      "n": 143
     },
     {
       "name": "Book Threads",
@@ -213,15 +213,15 @@
     },
     {
       "name": "спорт",
-      "n": 88
+      "n": 89
     },
     {
       "name": "AI Threads",
-      "n": 82
+      "n": 83
     },
     {
       "name": "Business Threads",
-      "n": 81
+      "n": 79
     },
     {
       "name": "бизнес",
@@ -229,11 +229,11 @@
     },
     {
       "name": "маркетинг",
-      "n": 55
+      "n": 54
     },
     {
       "name": "Москва",
-      "n": 51
+      "n": 52
     },
     {
       "name": "Музыка",
@@ -242,14 +242,14 @@
   ],
   "peak": [
     {
+      "day": "Wednesday",
+      "time": "12 PM - 3 PM",
+      "viewers": 2270
+    },
+    {
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
       "viewers": 2111
-    },
-    {
-      "day": "Wednesday",
-      "time": "12 PM - 3 PM",
-      "viewers": 2041
     },
     {
       "day": "Thursday",
@@ -258,9 +258,9 @@
     }
   ],
   "change": {
-    "views": 48,
-    "viewers": 15,
+    "views": 58,
+    "viewers": 25,
     "followers_net": 47,
-    "interactions": 108
+    "interactions": 118
   }
 }
