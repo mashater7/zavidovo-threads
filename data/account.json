@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-25T07:15:25.870Z",
+  "checked_at": "2026-12-26T07:16:20.098Z",
   "period": "Последние 30 дней",
-  "views": 21935,
-  "viewers": 10767,
-  "followers_net": 88,
-  "interactions": 401,
+  "views": 21915,
+  "viewers": 10782,
+  "followers_net": 87,
+  "interactions": 400,
   "links": [
     {
       "title": "Забронировать домик",
       "clicks": 74
     }
   ],
-  "viewers_followers": 131,
-  "viewers_nonfollowers": 10636,
+  "viewers_followers": 132,
+  "viewers_nonfollowers": 10650,
   "followers": 274,
   "viewers_demo": {
     "countries": [
@@ -137,15 +137,15 @@
         "pct": 12
       },
       {
-        "name": "Санкт-Петербург",
-        "pct": 2
-      },
-      {
         "name": "Балашиха",
         "pct": 2
       },
       {
         "name": "Казань",
+        "pct": 2
+      },
+      {
+        "name": "Санкт-Петербург",
         "pct": 2
       }
     ],
@@ -193,19 +193,19 @@
   "interests": [
     {
       "name": "Travel Threads",
-      "n": 152
+      "n": 156
     },
     {
       "name": "Путешествия",
-      "n": 145
+      "n": 146
     },
     {
       "name": "Dating Threads",
-      "n": 143
+      "n": 144
     },
     {
       "name": "Book Threads",
-      "n": 97
+      "n": 99
     },
     {
       "name": "Психология",
@@ -221,11 +221,11 @@
     },
     {
       "name": "Business Threads",
-      "n": 79
+      "n": 81
     },
     {
       "name": "бизнес",
-      "n": 72
+      "n": 73
     },
     {
       "name": "маркетинг",
@@ -233,7 +233,7 @@
     },
     {
       "name": "Москва",
-      "n": 52
+      "n": 53
     },
     {
       "name": "Музыка",
@@ -241,6 +241,11 @@
     }
   ],
   "peak": [
+    {
+      "day": "Thursday",
+      "time": "9 AM - 12 PM",
+      "viewers": 2340
+    },
     {
       "day": "Wednesday",
       "time": "12 PM - 3 PM",
@@ -250,17 +255,12 @@
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
       "viewers": 2111
-    },
-    {
-      "day": "Thursday",
-      "time": "9 PM - 12 AM",
-      "viewers": 1872
     }
   ],
   "change": {
     "views": 58,
     "viewers": 25,
     "followers_net": 47,
-    "interactions": 118
+    "interactions": 117
   }
 }
