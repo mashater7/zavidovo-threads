@@ -1,24 +1,24 @@
 {
-  "checked_at": "2026-12-30T07:15:43.758Z",
+  "checked_at": "2026-12-31T07:16:15.048Z",
   "period": "Последние 30 дней",
-  "views": 24878,
+  "views": 24918,
   "viewers": 12217,
-  "followers_net": 93,
+  "followers_net": 96,
   "interactions": 441,
   "links": [
     {
       "title": "Забронировать домик",
-      "clicks": 86
+      "clicks": 92
     }
   ],
   "viewers_followers": 140,
   "viewers_nonfollowers": 12077,
-  "followers": 279,
+  "followers": 282,
   "viewers_demo": {
     "countries": [
       {
         "name": "Россия",
-        "pct": 90
+        "pct": 91
       },
       {
         "name": "Беларусь",
@@ -51,11 +51,11 @@
         "pct": 3
       },
       {
-        "name": "Екатеринбург",
+        "name": "Дубки",
         "pct": 2
       },
       {
-        "name": "Минск",
+        "name": "Екатеринбург",
         "pct": 1
       }
     ],
@@ -66,7 +66,7 @@
       },
       {
         "name": "18 – 24",
-        "pct": 13
+        "pct": 12
       },
       {
         "name": "25 – 34",
@@ -74,7 +74,7 @@
       },
       {
         "name": "35 – 44",
-        "pct": 28
+        "pct": 29
       },
       {
         "name": "45 – 54",
@@ -92,15 +92,15 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 55
+        "pct": 53
       },
       {
         "name": "Мужской",
-        "pct": 25
+        "pct": 27
       },
       {
         "name": "Другое",
-        "pct": 20
+        "pct": 19
       }
     ]
   },
@@ -108,7 +108,7 @@
     "countries": [
       {
         "name": "Россия",
-        "pct": 81
+        "pct": 82
       },
       {
         "name": "Казахстан",
@@ -130,11 +130,15 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 31
+        "pct": 29
       },
       {
         "name": "Химки, Московская область",
         "pct": 12
+      },
+      {
+        "name": "Дубки",
+        "pct": 3
       },
       {
         "name": "Санкт-Петербург",
@@ -142,10 +146,6 @@
       },
       {
         "name": "Балашиха",
-        "pct": 2
-      },
-      {
-        "name": "Казань",
         "pct": 2
       }
     ],
@@ -156,7 +156,7 @@
       },
       {
         "name": "25 – 34",
-        "pct": 41
+        "pct": 40
       },
       {
         "name": "35 – 44",
@@ -178,7 +178,7 @@
     "gender": [
       {
         "name": "Женский",
-        "pct": 63
+        "pct": 62
       },
       {
         "name": "Мужской",
@@ -186,57 +186,62 @@
       },
       {
         "name": "Другое",
-        "pct": 20
+        "pct": 21
       }
     ]
   },
   "interests": [
     {
       "name": "Travel Threads",
-      "n": 177
+      "n": 181
     },
     {
       "name": "Dating Threads",
-      "n": 168
+      "n": 178
     },
     {
       "name": "Путешествия",
-      "n": 166
+      "n": 171
     },
     {
       "name": "Book Threads",
-      "n": 110
+      "n": 113
     },
     {
       "name": "AI Threads",
-      "n": 106
+      "n": 111
     },
     {
       "name": "Business Threads",
-      "n": 102
+      "n": 106
+    },
+    {
+      "name": "спорт",
+      "n": 95
     },
     {
       "name": "Психология",
       "n": 95
     },
     {
-      "name": "спорт",
-      "n": 94
-    },
-    {
       "name": "бизнес",
-      "n": 84
+      "n": 88
     },
     {
       "name": "Москва",
-      "n": 60
+      "n": 62
     },
     {
       "name": "маркетинг",
-      "n": 59
+      "n": 60
     }
   ],
   "peak": [
+    {
+      "day": "Tuesday",
+      "time": "9 PM - 12 AM",
+      "viewers": 3168
+    },
     {
       "day": "Monday",
       "time": "9 PM - 12 AM",
@@ -246,17 +251,12 @@
       "day": "Friday",
       "time": "12 PM - 3 PM",
       "viewers": 2444
-    },
-    {
-      "day": "Thursday",
-      "time": "9 AM - 12 PM",
-      "viewers": 2340
     }
   ],
   "change": {
-    "views": 164,
-    "viewers": 110,
-    "followers_net": 50,
-    "interactions": 294
+    "views": 1326,
+    "viewers": 1401,
+    "followers_net": 52,
+    "interactions": 2000
   }
 }
