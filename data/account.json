@@ -1,9 +1,9 @@
 {
-  "checked_at": "2027-01-01T07:15:57.275Z",
+  "checked_at": "2027-01-02T07:14:54.421Z",
   "period": "Последние 30 дней",
-  "views": 24893,
-  "viewers": 12240,
-  "followers_net": 96,
+  "views": 24900,
+  "viewers": 12243,
+  "followers_net": 97,
   "interactions": 440,
   "links": [
     {
@@ -12,7 +12,7 @@
     }
   ],
   "viewers_followers": 140,
-  "viewers_nonfollowers": 12100,
+  "viewers_nonfollowers": 12103,
   "followers": 282,
   "viewers_demo": {
     "countries": [
@@ -130,15 +130,11 @@
     "cities": [
       {
         "name": "Москва",
-        "pct": 29
+        "pct": 31
       },
       {
         "name": "Химки, Московская область",
-        "pct": 12
-      },
-      {
-        "name": "Дубки",
-        "pct": 3
+        "pct": 13
       },
       {
         "name": "Санкт-Петербург",
@@ -146,6 +142,10 @@
       },
       {
         "name": "Казань",
+        "pct": 2
+      },
+      {
+        "name": "Дубки",
         "pct": 2
       }
     ],
@@ -193,31 +193,31 @@
   "interests": [
     {
       "name": "Travel Threads",
-      "n": 181
+      "n": 183
     },
     {
       "name": "Dating Threads",
-      "n": 178
+      "n": 179
     },
     {
       "name": "Путешествия",
-      "n": 172
+      "n": 175
     },
     {
       "name": "Book Threads",
-      "n": 113
+      "n": 112
     },
     {
       "name": "AI Threads",
-      "n": 111
+      "n": 112
     },
     {
       "name": "Business Threads",
-      "n": 105
+      "n": 106
     },
     {
       "name": "Психология",
-      "n": 95
+      "n": 97
     },
     {
       "name": "спорт",
@@ -225,11 +225,11 @@
     },
     {
       "name": "бизнес",
-      "n": 88
+      "n": 90
     },
     {
       "name": "Москва",
-      "n": 63
+      "n": 64
     },
     {
       "name": "маркетинг",
@@ -243,20 +243,20 @@
       "viewers": 3255
     },
     {
+      "day": "Thursday",
+      "time": "12 PM - 3 PM",
+      "viewers": 3178
+    },
+    {
       "day": "Tuesday",
       "time": "9 PM - 12 AM",
       "viewers": 3168
-    },
-    {
-      "day": "Monday",
-      "time": "9 PM - 12 AM",
-      "viewers": 2482
     }
   ],
   "change": {
-    "views": 1874,
-    "viewers": 2263,
+    "views": 2069,
+    "viewers": 2633,
     "followers_net": 52,
-    "interactions": 2216
+    "interactions": 3043
   }
 }
